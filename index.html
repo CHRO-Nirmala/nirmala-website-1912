@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT: This text shows in the browser tab and in Google results -->
+<title>Nirmala Venkateswaran | HR Professional and CHRO </title>
+<meta name="description" content="I am a HR professional with special interest in leadership, people development and promoting a great employee experience in the workplace.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink: #17302D;        /* main text and dark sections */
+    --ink-soft: #4B615E;   /* secondary text */
+    --paper: #F5F8F6;      /* page background */
+    --mint: #DCEBE5;       /* soft panels */
+    --marigold: #F0B63A;   /* accent */
+    --line: #C9D8D2;
+    --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --body: "Figtree", "Segoe UI", system-ui, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body {
+    margin: 0;
+    font-family: var(--body);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    color: var(--ink);
+    background: var(--paper);
+  }
+
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; border-radius: 4px; }
+
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 88px 0; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; letter-spacing: -0.02em; }
+  h2 { font-size: clamp(2rem, 4.5vw, 2.75rem); margin-bottom: 36px; }
+  p { margin: 0 0 1em; max-width: 62ch; }
+
+  /* ---------- Navigation ---------- */
+  header.nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(245, 248, 246, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-family: var(--display); font-weight: 700; font-size: 1.15rem; text-decoration: none; }
+  .nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; }
+  .nav ul a { text-decoration: none; font-weight: 500; font-size: 0.95rem; color: var(--ink-soft); padding: 6px 0; }
+  .nav ul a:hover { color: var(--ink); box-shadow: 0 2px 0 var(--marigold); }
+  @media (max-width: 560px) {
+    .nav .wrap { height: auto; padding-top: 10px; padding-bottom: 10px; flex-direction: column; gap: 4px; }
+    .nav ul { gap: 16px; }
+  }
+
+  /* ---------- Hero / About ---------- */
+  #about { padding-top: 72px; }
+  .hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 56px; align-items: center; }
+  .hero h1 { font-size: clamp(2.6rem, 8vw, 4.75rem); margin-bottom: 20px; }
+  .hero .role { font-size: 1.25rem; color: var(--ink-soft); margin-bottom: 24px; }
+  .portrait {
+    aspect-ratio: 1; width: 100%; max-width: 340px; justify-self: center;
+    border-radius: 50%;
+    background: var(--ink); color: var(--marigold);
+    display: grid; place-items: center;
+    font-family: var(--display); font-weight: 700; font-size: 6rem;
+    border: 10px solid var(--mint);
+    overflow: hidden;
+  }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; gap: 36px; }
+    .portrait { max-width: 220px; justify-self: start; order: -1; font-size: 4rem; }
+  }
+
+  .btn {
+    display: inline-block; text-decoration: none; font-weight: 600;
+    padding: 13px 24px; border-radius: 999px;
+    background: var(--marigold); color: var(--ink);
+    transition: transform .15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.ghost { background: transparent; border: 2px solid var(--ink); margin-left: 8px; }
+  @media (max-width: 420px) { .btn.ghost { margin-left: 0; margin-top: 10px; } }
+
+  /* ---------- Experience (a real sequence, so a timeline) ---------- */
+  #experience { background: var(--mint); }
+  .timeline { list-style: none; margin: 0; padding: 0 0 0 28px; border-left: 3px solid var(--ink); }
+  .timeline li { position: relative; padding: 0 0 44px 28px; }
+  .timeline li:last-child { padding-bottom: 0; }
+  .timeline li::before {
+    content: ""; position: absolute; left: -41px; top: 7px;
+    width: 16px; height: 16px; border-radius: 50%;
+    background: var(--marigold); border: 3px solid var(--ink);
+  }
+  .timeline .when { font-size: 0.95rem; color: var(--ink-soft); font-weight: 500; margin-bottom: 2px; }
+  .timeline h3 { font-size: 1.45rem; margin-bottom: 2px; }
+  .timeline .where { font-weight: 600; margin-bottom: 10px; }
+  .timeline ul { margin: 0; padding-left: 1.1em; max-width: 62ch; }
+  .timeline ul li { padding: 0 0 6px; position: static; }
+  .timeline ul li::before { display: none; }
+
+  /* ---------- Passions ---------- */
+  .passions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 56px; }
+  .passion { padding: 26px 0; border-top: 2px solid var(--ink); }
+  .passion h3 { font-size: 1.6rem; margin-bottom: 8px; }
+  .passion p { color: var(--ink-soft); margin: 0; }
+  @media (max-width: 760px) { .passions { grid-template-columns: 1fr; } }
+
+  /* ---------- Contact ---------- */
+  #contact { background: var(--ink); color: var(--paper); }
+  #contact p { color: #C7D8D3; }
+  .email {
+    display: inline-block;
+    font-family: var(--display); font-weight: 700;
+    font-size: clamp(1.4rem, 5vw, 2.6rem);
+    color: var(--marigold); text-decoration: none;
+    border-bottom: 3px solid var(--marigold);
+    margin: 8px 0 32px; word-break: break-all;
+  }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .links a {
+    text-decoration: none; font-weight: 600;
+    padding: 11px 22px; border-radius: 999px;
+    border: 2px solid #5E7C77;
+  }
+  .links a:hover { border-color: var(--marigold); color: var(--marigold); }
+
+  footer { background: var(--ink); color: #8FA8A2; text-align: center; font-size: 0.9rem; padding: 0 24px 36px; }
+</style>
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#about">Nirmala V</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#passions">Passions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+  <!-- ============ ABOUT ME ============ -->
+  <section id="about">
+    <div class="wrap hero">
+      <div>
+        <!-- EDIT: your name, job title and short introduction -->
+        <h1>Nirmala V</h1>
+        <p class="role">HR professional helping teams to set up companies, hire manpower and shape up in size and scale.</p>
+        <p>I have spent over 20 years in human resources, supporting growing companies with recruitment, employee relations, learning programmes and people practices. I believe good companies value their people, help them grow and retain good talent.</p>
+        <p>I enjoy providing creative solutions and turning policies into practical, human conversations that managers and employees actually use.</p>
+        <p style="margin-top:28px">
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn ghost" href="#experience">See my experience</a>
+        </p>
+      </div>
+
+      <!-- EDIT: To use a photo, replace the line with initials by:
+           <img src="photo.jpg" alt="Photo of Nirmala">
+           and upload photo.jpg to GitHub together with this file. -->
+      <div class="portrait" aria-label="Initials PS">NV</div>
+    </div>
+  </section>
+
+  <!-- ============ MY EXPERIENCE ============ -->
+  <section id="experience">
+    <div class="wrap">
+      <h2>My experience</h2>
+
+      <ol class="timeline">
+        <!-- EDIT: change each job. To add a job, copy a whole <li> ... </li> block. -->
+        <li>
+          <div class="when">2018 to present</div>
+          <h3>CHRO</h3>
+          <div class="where">Howden Insurance Brokers, Mumbai</div>
+          <ul>
+            <li>Partner with leaders across 300+ employees on People strategy, Talent and Culture.</li>
+            <li>Redesigned employee experience, making it more humane and less robotic.</li>
+            <li>Lead employee relations cases with fairness and clear documentation.</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="when">2010 to 2018</div>
+          <h3>AGM-HR</h3>
+          <div class="where">Murugappa Group, Chennai</div>
+          <ul>
+            <li>Managed manpower hiring, talent retention and L&D.</li>
+            <li>Introduced varioue training series related to sales and soft skills.</li>
+            <li>Maintained HR policies and compliance with labour regulations.</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="when">2016 to 2018</div>
+          <h3>HR Executive</h3>
+          <div class="where">Company Name, City</div>
+          <ul>
+            <li>Coordinated payroll inputs, attendance and employee records.</li>
+            <li>Supported campus hiring drives and induction programmes.</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="when">2016</div>
+          <h3>MBA in Human Resource Management</h3>
+          <div class="where">University Name</div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ WHAT I AM PASSIONATE ABOUT ============ -->
+  <section id="passions">
+    <div class="wrap">
+      <h2>What I am passionate about</h2>
+
+      <!-- EDIT: change the titles and sentences to your own interests -->
+      <div class="passions">
+        <div class="passion">
+          <h3>Talent development and upskilling</h3>
+          <p>Competency Mapping, identification of gaps and training calendars.</p>
+        </div>
+        <div class="passion">
+          <h3>Manager capability</h3>
+          <p>Most people leave managers, not companies. I like helping managers give honest feedback with confidence and help to retain good talent.</p>
+        </div>
+        <div class="passion">
+          <h3>Wellbeing at work</h3>
+          <p>Sustainable workloads, open conversations about mental health and flexibility that is real, not just written down.</p>
+        </div>
+        <div class="passion">
+          <h3>Continuous learning</h3>
+          <p>Building careers through mentoring, stretch projects and learning paths people look forward to.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Whether you are hiring, building an HR team or just want to talk about people and work, I would be glad to hear from you.</p>
+
+      <!-- EDIT: your email address (change it in both places) -->
+      <a class="email" href="mailto:nirmala@howden.com">nirmala@howden.com</a>
+
+      <div class="links">
+        <!-- EDIT: your LinkedIn address and phone number. Delete a line you do not want. -->
+        <a href="https://www.linkedin.com/in/Nirmala Venkateswaran" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="tel:+919381005852">Call me</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <!-- EDIT: your name -->
+  <p style="margin:0 auto">&copy; 2026 Nirmala V</p>
+</footer>
+
+</body>
+</html>
